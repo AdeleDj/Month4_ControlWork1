@@ -1,0 +1,13 @@
+<h1>Категории</h1>
+
+{% for cat in categories %}
+
+<h2><a href="/categories/{{ cat.id }}/">{{ cat.name }}</a></h2>
+
+{% empty %}
+<p>Категорий пока нет</p>
+
+{% endfor %}
+
+<br>
+<a href="/products/">Все товары</a>

@@ -1,0 +1,16 @@
+<h1>Товары категории: {{ category.name }}</h1>
+
+{% for p in products %}
+
+<h2>{{ p.name }}</h2>
+<p>Цена: {{ p.price }} сом</p>
+
+<hr>
+
+{% empty %}
+<p>В этой категории пока нет товаров</p>
+
+{% endfor %}
+
+<br>
+<a href="/categories/">Назад к категориям</a>
